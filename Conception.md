@@ -11,4 +11,10 @@ Indication :
 ## Base de donnée
 
 ## Maquettes
-
+Source : [Main.ep](Maquettes/Main.ep)
+### Accueil
+![Main](Maquettes/Main.png)
+### Ajout / modification de webcam
+![Ajout modification webcam](Maquettes/Nouvelle%20Edition%20webcam.png)
+### Fiche webcam
+![Fiche webcam](Maquettes/Fiche%20Webcam.png)

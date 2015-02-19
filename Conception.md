@@ -9,7 +9,7 @@ Indication :
 * CRUD : Create Read Update Delete
 
 ## Base de donnée
-
+![Schéma BDD](BDD/MyWebCams.jpg)
 ## Maquettes
 Source : [Main.ep](Maquettes/Main.ep) (Editeur : [http://pencil.evolus.vn/](http://pencil.evolus.vn/)
 ### Accueil

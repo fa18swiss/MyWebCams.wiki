@@ -11,7 +11,7 @@ Indication :
 ## Base de donnée
 
 ## Maquettes
-Source : [Main.ep](Maquettes/Main.ep)
+Source : [Main.ep](Maquettes/Main.ep) (Editeur : [http://pencil.evolus.vn/](http://pencil.evolus.vn/)
 ### Accueil
 ![Main](Maquettes/Main.png)
 ### Ajout / modification de webcam
